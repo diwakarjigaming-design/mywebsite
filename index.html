@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Facebook Unlocker Bot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1877f2, #0f3d91);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 50px auto;
+            background: white;
+            color: #333;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #1877f2;
+        }
+
+        .btn {
+            display: block;
+            width: 90%;
+            margin: 15px auto;
+            padding: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background: #1877f2;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0f5dc0;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Facebook Unlocker Bot</h1>
+        <p>Select your problem:</p>
+
+        <button class="btn" onclick="goNext()">🔒 Locked Facebook Account</button>
+        <button class="btn" onclick="goNext()">🔑 Two Factor Authentication Problem</button>
+        <button class="btn" onclick="goNext()">⚠️ Hacked Account Recovery</button>
+
+        <footer>
+            © 2026 Facebook Unlocker Bot (official facebook Version)
+        </footer>
+    </div>
+
+    <script>
+        function goNext() {
+            // Next page (prank page)
+            window.location.href = "process.html";
+        }
+    </script>
+
+</body>
+</html>
